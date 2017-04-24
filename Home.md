@@ -1,9 +1,9 @@
 ##  Plate-forme de partage et de projets collaboratifs à modération horizontale
-#  HUmanBeing (HUB)
+#  [HUmanBeing](http://hub-humanbeing.com/)(HUB)
 
 ![](http://img15.hostingpics.net/pics/421242aquarelleHUBV1.gif)
 
-contact : **contact  [@]  hub-humanbeing.com**
+http://hub-humanbeing.com/
 
 
 Le mouvement contre la loi travail, à travers les Nuits-debout et les différents assemblées de luttes ont mis en avant un réel bouillonnement d’initiatives et une volonté forte de passer à l’action!
