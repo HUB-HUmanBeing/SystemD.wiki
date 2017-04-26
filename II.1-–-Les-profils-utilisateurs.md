@@ -12,9 +12,9 @@ Les profils utilisateurs pourront peut-être aussi offrir des services de résea
 *  image perso de pseudo
 *  une situation géographique (par ville)
 *  un texte de présentation personnelle.
-*  une liste de compétences (à cocher parmi des compétences proposées)
-*  accès à un outil permettant de proposer une nouvelle compétence à ajouter à la commission en charge de l’administration du logiciel (commission intégrée au fonctionnement de du logiciel comme n’importe quel projet et soumise a la modération horizontale comme les autres).
-*  une liste d’envie de rejoindre des projets de telle ou telle catégorie (à cocher parmi les différentes catégories de projet, Cf. II. 2.b).
+*  une liste de compétences
+*  accès à un outil permettant de proposer une nouvelle compétence à ajouter.
+*  une liste d’envie de rejoindre des projets de telle ou telle catégorie.
 
 **Système de communication entre les utilisateurs**
 *  un système de messagerie inter-compte utilisateurs
