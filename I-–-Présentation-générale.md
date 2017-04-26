@@ -2,15 +2,16 @@
 
 ## I.1 Idée Générale
 
-Ce logiciel mettra en lien les projets, les compétences, et les ressources disponibles de chaque utilisateur, via l’envoi de notifications automatiques, et ainsi contribuera de façon pragmatique à mettre en place un réseau économique et social parallèle non monétaire fondé sur la solidarité et la démocratie horizontale.
+l'application mettra en lien les projets, les compétences, et les ressources disponibles de chaque utilisateur, et ainsi contribuera de façon pragmatique à mettre en place un réseau économique et social parallèle non monétaire fondé sur la solidarité, la collaboration, le partage et la gratuité.
 
-Chaque utilisateur devra renseigner à l’inscription une liste de ses compétences, de ses ressources, de ses disponibilités et de ses besoins sur une base de données partagée et publique en ligne.
+Chaque utilisateurrenseignera une liste de ses compétences, de ses ressources, de de ses besoins
 
-Chaque utilisateur pourra soumettre des projets dans lesquels seront définit l’ensemble des compétences et ressources nécessaires pour les mener à bien. Tous les projets entrepris se dérouleront dans la transparence et pourront être remis en question par d’autres utilisateurs « lanceurs d’alerte ».
+Chaque utilisateur pourra soumettre des projets dans lesquels seront définit l’ensemble des compétences et ressources nécessaires pour les mener à bien. 
 
 Le logiciel aura pour fonction de mettre en lien les ressources existantes et les besoins, de mettre en lien les projets et les compétences de chacun dans une transparence absolue, et sera un outil permettant à chacun de prendre connaissance de ce qu’il se fait et éventuellement de voir son avis sur les différents projets en cours être pris en considération. Cet outil permettra à l’humanité de s’émanciper de la domination capitaliste pour produire socialement son existence.
 
-Le logiciel pourra être utilisé via un site internet, ou tout outil connecté utile (va-t-on enfin trouver une application à la Google-Watch ?)
+Tous les projets existants seront modérés par la communauté, et chaque utilisateur pourra demander la médiation de la comunauté dans ses differends avec tel ou tel projets ou utilisateur
+
 
 > Exemple :
 > * Utilisateur 1 : il a pour projet de réaliser une télé Debout. Il a besoin de nombreuses compétences (preneur son, cameraman, monteur vidéos, informaticiens capables de mettre en ligne le contenu…) et de ressources (micro, caméra, clef 3G… etc.) il spécifie qu’il souhaite que son projet se réalise avec des personnes se situant dans un rayon de 5 km.
