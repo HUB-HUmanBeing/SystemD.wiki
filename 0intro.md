@@ -1,3 +1,4 @@
+#  [HUmanBeing](http://hub-humanbeing.com/)
 # Introduction :
 
 Le mode de production capitaliste nous montre chaque jour les symptômes de son déclin inéluctable. Les diverses luttes, avec peut-être en tête de celles-ci le mouvement contre la loi travail, et les nuit-debout ont montré qu’il était tout à fait possible de s’organiser à plusieurs sur des bases de gratuité, de partage, d’écoute et de prise en compte de la singularité de chacun, de libération de la créativité.
