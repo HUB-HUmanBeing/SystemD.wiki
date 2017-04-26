@@ -1,5 +1,5 @@
 ##  Plate-forme de partage et de projets collaboratifs à modération horizontale
-#  [HUmanBeing](http://hub-humanbeing.com/)(HUB)
+#  [HUmanBeing](http://hub-humanbeing.com/)
 
 ![](http://img15.hostingpics.net/pics/421242aquarelleHUBV1.gif)
 
