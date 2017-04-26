@@ -6,6 +6,7 @@ Le mode de production capitaliste nous montre chaque jour les symptômes de son 
 ## Genèse du projet
 
 Durant le mouvement contre la loi travail, et notamment durant les nuits-debout qui en faisaient partie, nous avons fait le constat décevant que seul une infime proportion des envies et des projets des participants parvenaient a se concrétiser. D’autre part il est apparu qu’un grand nombre de personnes sont passé sur les places avec l’envie de mettre leurs énergies et leurs compétences au service du mouvement social sans pour autant parvenir a trouvé des projets a rejoindre. Malgré les efforts en panneau d’affichage, liste mail, il est apparu que les moyens a disposition ne permettaient pas une mise en lien efficace des compétences et des projets, ni la mise en lien des ressources que nombreux étaient prêts a partagé avec les besoins des individus et des projets. 
+
 Il nous est ainsi apparu la possibilité de se servir de l’informatique pour pallier a ce problème. Nous nous sommes aussi très rapidement dit que ce projet avait des potentialités qui dépassaient largement le cadre de l’organisation et la coordination de la lutte, et qu’il esquissait en quelque sorte ce que pourraient être les rapports de production d’une société post-capitaliste.
 
 ##Ambitions du projet
@@ -15,8 +16,11 @@ L’ambition de ce projet consiste à offrir à l’humanité un outil qui perme
 ## Diagnostique
 
 Le principe de fonctionnement des Nuit-debout n’avait rien de semblable avec celui de la politique actuelle. Nous n’avions pas un pouvoir centralisé des assemblées populaires qui édictaient des directives auxquelles tous les membres devaient se soumettre. Ce à quoi nous avons assisté, c’est à un foisonnement de projets et d’initiatives qui évoluaient dans la transparence vis-à-vis de chacun des membres, qui avaient ou n’avaient pas le consentement de la majorité et dont la communauté restait solidaire ou se désolidarisait. Le pouvoir de faire avancer les choses revenait à chacun des groupes de travail qui mettaient des projets en œuvre dans la mesure où ce qu’ils faisaient n'etait pas désaprouvé pardes personnes présentes.
+
 Les assemblées étaient ainsi plus le lieu privilégié où chaque projet se présente et où l’on débat pour savoir si ce qui est entrepris est ou non néfaste que le lieu de décision de l’orientation a donné aux initiatives.
+
 Le modèle de fonctionnement est un modèle du consentement, on peut dire aussi une « do-cratie », il ressemble bien plus à une nuée d’initiatives qui évoluent toutes en vue du bien être de la communauté et avec respect vis-à-vis de chacun de ses membres, qu’à un organigramme pyramidal dont l’Assemblée Populaire serait le haut et les commissions et sous commissions des relais de pouvoir. Il nous semble ainsi que le modèle sur laquelle on pourrait se baser est proche de la nuée d’oiseau, évoluant sans direction centralisée, ou chaque membre a conscience de la nécessitée de la solidarité vis-à-vis de chacun des autres (l’isolement d’un oiseau vis-à-vis de la nuée est synonyme de danger), et où, malgré la quantité impressionnante de trajectoires individuelles divergentes, les collisions entre individus sont évités.
+
 ce modèle vient en opposition des modèles ou chaque individu se soumet a une organisation qui édicte des directives auquel chacun doit se soumettre.
 
 
@@ -24,20 +28,25 @@ ce modèle vient en opposition des modèles ou chaque individu se soumet a une o
 
 
 On a même pu constater que lorsque l’Assemblée Populaire, aussi démocratique qu’elle soit, se veut seule initiatrice des dynamiques, elle se résume à un « y a qu’a faut qu’on » absolument stérile en termes d’action, culpabilisant chacun des membres présents. Pour qu’un tel système fonctionne il faudrait que l’Assemblée Populaire se dote d’agents venant contraindre les participants à exécuter les directives proposées, ce que personne sur la place n’aurait toléré avec raison.
+
 Ainsi sur les places, ce n’est pas la décision collective qui fait mouvement, mais bien les projets individuels et collectifs. L’Assemblée Populaire a bien sa place, mais en tant qu’espace de modération horizontale des différents projets qui sont eux centraux dans la dynamique de notre mouvement. Pour reprendre la comparaison avec la nuée d’oiseau, l’assemblé est l’espace ou chaque oiseau communique sa trajectoire pour éviter les collisions.
 
 
 ## Conséquences sur la création d’un outil numérique.
 
 S’il est conçu comme un soutien à la démocratie, c’est-à-dire au débat d’idée et au vote, il sera un soutien à l’immobilisme du mouvement, et nous aurons créé une version numérisée ultra performante du « y a qu’a faut qu’on ». Seule la désapprobation d’une initiative par la communauté se doit d’être prise en compte.
+
 Si nous voulons créer un outil numérique permettant de soutenir efficacement le fonctionnement sur les places, il doit être conçu comme un soutien aux initiatives et projets avec une modération horizontale. Or, ce qui est facilitateur des projets et initiatives, c’est le soutien à la mise en relation des compétences et des projets, et le soutien à la mise en relation des besoins avec les ressources disponibles.
+
 Ainsi, un projet d’outil numérique qui permettrait d’accompagner au plus juste la dynamique des luttes actuelles dans ce qu’elles ont de plus fécond, de plus « en mouvement » se doit d’être dans l’acceptation de ce constat, et n’utiliser comme catégories que celles qui font le mouvement : l’individu et ses compétences, les projets, le partage, la modération horizontale des projets.
+
 Enfin, dans la mesure où toute lutte est un processus, un outil qui se proposerait d’en accompagner le mouvement se doit d’être lui aussi en mouvement, donc Open Source et implémentable pour en suivre les évolutions et les besoins.
 C’est l’objectif que se donne le projet HUmanBeing
 
 ## Critique des solutions existantes :
 
 Ces éléments de réflexions nous permettent de pointer les écueils des solutions existantes.
+
 * L’une triviale, c’est que Facebook est inadapté au développement du mouvement. Ce réseau social est un outil qui ne connaît pas la catégorie projet, et qui est un faiseur de communautés fondées sur des partages d’idéaux et de représentations et non sur le partage de projet commun. Mais nous savons que tant que notre mouvement ne peut dépasser le partage d’idéaux politiques, il ne peut être lui-même politique que dans une sphère compétemment idéelle, et que du coup, il délègue le projet politique à d’autres.
 
 * L’autre, c’est que chercher la solution dans un outil de démocratie est une erreur : nous ne sommes pas un mouvement pyramidal comme l’étaient les révolutions ouvrières avec à leur tête le parti par exemple. Nous ne voulons plus des pyramides qu’elles aient une tête « absolument démocratique » (avec la cervelle liquide ou pas, Cf. démocratie liquide) car nous fonctionnons de manière horizontale, nous sommes individuellement initiateurs des dynamiques dans lesquelles nous nous mouvons.
