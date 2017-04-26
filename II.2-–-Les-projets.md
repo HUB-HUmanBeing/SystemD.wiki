@@ -6,18 +6,10 @@ Les projets pourront être initiés par tous. Devront être spécifiés : la nat
 
 Le logiciel proposera une mise en forme ergonomique aux fiches projets (titres, propositions à cocher, informations minimum à renseigner…) pour aider les porteurs de projet à définir précisément ce qu’ils entreprennent et pour aider le logiciel à mettre en relation tous les contributeurs potentiels.
 
-Le projet n’est pas assigné à la personne qui l’a créé. Il est porté par tous les membres qui l’ont rejoint.
-Les projets auront une ampleur définie conjointement par le nombre de personnes participantes et par la zone géographique sur laquelle les compétences et les ressources sont recherchées.
+peut etre qu'il s'averera nécessaire de définir differents status au sein des projets : de la meme manière que les projets réels fonctionnenet souvent avec un noyau "dévoué" au projet et des contributeurs qui gravitent autour et participent  plus sporadiquement, il sera peut etre souhaitable de coller a ces fonctionnements.
 
-Le logiciel pourra également remplir la fonction de support à la conduite de projet, avec des agendas partagés, un système de « Cloud », des listes de discussion, des plannings des différentes tâches à réaliser dans l’ordre (tableau de Gantt / rétro-planning), et toute autre fonctionnalité nécessaire.
+Le logiciel pourra également remplir la fonction de support à la conduite de projet, avec des agendas partagés, un système de « Cloud », des listes de discussion, des plannings des différentes tâches, ou toute autre fonctionnalité nécessaire.
 
-L’idée étant que les projets commenceront par des initiatives réduites du genre « cantine gratuite », mais que le logiciel permette de coordonner des projets d’envergure majeure comme « projet de fermeture de la centrale nucléaire de … », demandant des compétences multiples, un haut niveau de coopération et donc un logiciel capable de coordonner des projets énormes fait de nombreux sous projets/sous commissions.
-
-En y réfléchissant bien, un projet se résume dans ses fonctionnalités à un Forum, avec un portail comprenant un Planning, une description, une liste de membres tous Administrateurs, et une liste de compétences recherchées.
-
-Peut-être sera-t-il nécessaire de prévoir un statut de « nouveau membre » sans la totalité des droits d’administration du projet afin d’éviter le trollage du projet. Par exemple, un nouveau membre ne pourra ajouter d’autre utilisateur comme membres du projet avant d’avoir été membre du projet durant une certaine période.
-
-Il pourra aussi être nécessaire de rendre possible l’exclusion d’un membre du projet si par exemple 80 % des membres du projet trouvent cela souhaitable. Ou faire passer un « nouveau membre a la catégorie « membre à part entière » plus rapidement que le délai prévu si 80² des autres utilisateurs sont OK avec ça.
 
 
 ## II.2.b Fonctionnalités à mettre en place dans le programme de base
