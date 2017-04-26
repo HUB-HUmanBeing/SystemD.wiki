@@ -3,7 +3,7 @@
 
 Le mode de production capitaliste nous montre chaque jour les symptômes de son déclin inéluctable. Les diverses luttes, avec peut-être en tête de celles-ci le mouvement contre la loi travail, et les nuit-debout ont montré qu’il était tout à fait possible de s’organiser à plusieurs sur des bases de gratuité, de partage, d’écoute et de prise en compte de la singularité de chacun, de libération de la créativité.
 
-G## enèse du projet
+## Genèse du projet
 
 Durant le mouvement contre la loi travail, et notamment durant les nuits-debout qui en faisaient partie, nous avons fait le constat décevant que seul une infime proportion des envies et des projets des participants parvenaient a se concrétiser. D’autre part il est apparu qu’un grand nombre de personnes sont passé sur les places avec l’envie de mettre leurs énergies et leurs compétences au service du mouvement social sans pour autant parvenir a trouvé des projets a rejoindre. Malgré les efforts en panneau d’affichage, liste mail, il est apparu que les moyens a disposition ne permettaient pas une mise en lien efficace des compétences et des projets, ni la mise en lien des ressources que nombreux étaient prêts a partagé avec les besoins des individus et des projets. Il nous est ainsi apparu la possibilité de se servir de l’informatique pour pallier a ce problème. Il nous est apparu que ce projet avait des potentialités qui dépassaient largement le cadre de l’organisation et la coordination de la lutte, et qu’il esquissait en quelque sorte ce que pourraient être les rapports de production d’une société post-capitaliste.
 Ambitions du projet
@@ -27,7 +27,7 @@ Ainsi sur les places, ce n’est pas la décision collective qui fait mouvement,
 
 ## Conséquences sur la création d’un outil numérique.
 
-	S’il est conçu comme un soutien à la démocratie, c’est-à-dire au débat d’idée et au vote, il sera un soutien à l’immobilisme du mouvement, et nous aurons créé une version numérisée ultra performante du « y a qu’a faut qu’on ». Seule la désapprobation d’une initiative par la communauté se doit d’être prise en compte.
+S’il est conçu comme un soutien à la démocratie, c’est-à-dire au débat d’idée et au vote, il sera un soutien à l’immobilisme du mouvement, et nous aurons créé une version numérisée ultra performante du « y a qu’a faut qu’on ». Seule la désapprobation d’une initiative par la communauté se doit d’être prise en compte.
 Si nous voulons créer un outil numérique permettant de soutenir efficacement le fonctionnement sur les places, il doit être conçu comme un soutien aux initiatives et projets avec une modération horizontale. Or, ce qui est facilitateur des projets et initiatives, c’est le soutien à la mise en relation des compétences et des projets, et le soutien à la mise en relation des besoins avec les ressources disponibles.
 Ainsi, un projet d’outil numérique qui permettrait d’accompagner au plus juste la dynamique des luttes actuelles dans ce qu’elles ont de plus fécond, de plus « en mouvement » se doit d’être dans l’acceptation de ce constat, et n’utiliser comme catégories que celles qui font le mouvement : l’individu et ses compétences, les projets, le partage, la modération horizontale des projets.
 Enfin, dans la mesure où toute lutte est un processus, un outil qui se proposerait d’en accompagner le mouvement se doit d’être lui aussi en mouvement, donc Open Source et implémentable pour en suivre les évolutions et les besoins.
@@ -35,7 +35,7 @@ C’est l’objectif que se donne le projet HUmanBeing
 
 ## Critique des solutions existantes :
 
-	Ces éléments de réflexions nous permettent de pointer les écueils des solutions existantes.
+Ces éléments de réflexions nous permettent de pointer les écueils des solutions existantes.
 * L’une triviale, c’est que Facebook est inadapté au développement du mouvement. Ce réseau social est un outil qui ne connaît pas la catégorie projet, et qui est un faiseur de communautés fondées sur des partages d’idéaux et de représentations et non sur le partage de projet commun. Mais nous savons que tant que notre mouvement ne peut dépasser le partage d’idéaux politiques, il ne peut être lui-même politique que dans une sphère compétemment idéelle, et que du coup, il délègue le projet politique à d’autres.
 
 * L’autre, c’est que chercher la solution dans un outil de démocratie est une erreur : nous ne sommes pas un mouvement pyramidal comme l’étaient les révolutions ouvrières avec à leur tête le parti par exemple. Nous ne voulons plus des pyramides qu’elles aient une tête « absolument démocratique » (avec la cervelle liquide ou pas, Cf. démocratie liquide) car nous fonctionnons de manière horizontale, nous sommes individuellement initiateurs des dynamiques dans lesquelles nous nous mouvons.
